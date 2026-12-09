@@ -1,0 +1,265 @@
+{
+  "status": "passed",
+  "routes": 8,
+  "checks": [
+    {
+      "route": "404.html",
+      "width": 375,
+      "ok": true,
+      "heading": "This page has gone missing",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "appointments.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Book your appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 375,
+      "ok": true,
+      "heading": "We’re here to help",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Gentle dental care that puts you at ease.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "patients.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Everything you need before your visit",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "service.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Dental implants",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "services.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Treatments explained, with honest prices",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 375,
+      "ok": true,
+      "heading": "The people behind the smiles",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 768,
+      "ok": true,
+      "heading": "This page has gone missing",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "appointments.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Book your appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 768,
+      "ok": true,
+      "heading": "We’re here to help",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Gentle dental care that puts you at ease.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "patients.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Everything you need before your visit",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "service.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Dental implants",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "services.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Treatments explained, with honest prices",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 768,
+      "ok": true,
+      "heading": "The people behind the smiles",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "This page has gone missing",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "appointments.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Book your appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "We’re here to help",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Gentle dental care that puts you at ease.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "patients.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Everything you need before your visit",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "service.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Dental implants",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "services.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Treatments explained, with honest prices",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "The people behind the smiles",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "This page has gone missing",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "appointments.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Book your appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "We’re here to help",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Gentle dental care that puts you at ease.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "patients.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Everything you need before your visit",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "service.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Dental implants",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "services.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Treatments explained, with honest prices",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "The people behind the smiles",
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "failures": [],
+  "external_media": "Remote fonts and photos deliberately blocked in route QA; visual parity of remote media not asserted",
+  "client_ready": false
+}

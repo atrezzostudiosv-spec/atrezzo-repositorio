@@ -1,0 +1,156 @@
+{
+  "repository": "empeeryal/freeframe-templates",
+  "commit": "2986371e14d6dbb40d0bbb634568e9be723b2828",
+  "license": "MIT",
+  "license_source": "upstream LICENSE.txt",
+  "source_files": 29,
+  "package_sha256": "974d2875ddc56176b1169fa8e5bd7423bd8ee367239fb1e8963e859fe80e4e52",
+  "source_file_hashes": [
+    {
+      "path": "source/404.html",
+      "sha256": "b81e10228bedcb908fe9129c5a9c4c82d86cb648c3f40bffc4d751185cf1a667",
+      "source_path": "clinic/404.html"
+    },
+    {
+      "path": "source/CHANGELOG.md",
+      "sha256": "6a29407c09c2093f7e2c22c44ee2cf2f5bc66aff006056ab81d76976af187aa2",
+      "source_path": "clinic/CHANGELOG.md"
+    },
+    {
+      "path": "source/DOCS.md",
+      "sha256": "bc08a729db224bf8a472b709db1496dc8035ccaa51cfa4ca64c4b34f2c938118",
+      "source_path": "clinic/DOCS.md"
+    },
+    {
+      "path": "source/LICENSE.txt",
+      "sha256": "3f79343ee10fa8a579747caed8d33a3d17a63c5fcb087627665cc294ad1b0fb3",
+      "source_path": "clinic/LICENSE.txt"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "23d3020051dcc7099d16fcf13f4473b405fce3988ee8e8c8e4de0ad1d4846643",
+      "source_path": "clinic/README.md"
+    },
+    {
+      "path": "source/appointments.html",
+      "sha256": "8a55718dfc30b3d52ff4b671f42802b0104d788170aa3f8cfdf2e8d7f8ddc60e",
+      "source_path": "clinic/appointments.html"
+    },
+    {
+      "path": "source/assets/css/style.css",
+      "sha256": "a74fd994de5fd814fe776e6fa83e994b4819c9a45b2073706df11f1babdfabfe",
+      "source_path": "clinic/assets/css/style.css"
+    },
+    {
+      "path": "source/assets/img/dr-alvarez.svg",
+      "sha256": "5c651baa853dcf856f7e1d1527abf7713c2864a39f7da59afed94b17f2245fe1",
+      "source_path": "clinic/assets/img/dr-alvarez.svg"
+    },
+    {
+      "path": "source/assets/img/dr-hartmann.svg",
+      "sha256": "8f3fbe2e013c5af27da221d511286b36504d508ad2d7aceae76640b98ad26865",
+      "source_path": "clinic/assets/img/dr-hartmann.svg"
+    },
+    {
+      "path": "source/assets/img/dr-kim.svg",
+      "sha256": "9e2a4842a4e2d6b3ee78d898f391660655316a34d44f52197ac7029602513e2f",
+      "source_path": "clinic/assets/img/dr-kim.svg"
+    },
+    {
+      "path": "source/assets/img/dr-okoye.svg",
+      "sha256": "160e099d79ea9625cd8f628cc9024eaf3b32dbb5305b022cac60770b3ddbe1dd",
+      "source_path": "clinic/assets/img/dr-okoye.svg"
+    },
+    {
+      "path": "source/assets/img/dr-raman.svg",
+      "sha256": "a71edec9df5366404af42b4b9fea90d9a70d64abe922df49ba3eb37495d95fe6",
+      "source_path": "clinic/assets/img/dr-raman.svg"
+    },
+    {
+      "path": "source/assets/img/favicon.svg",
+      "sha256": "9f9276d972fa332efa638b8233b75985af234bd11b3265fd83a25664ad55639d",
+      "source_path": "clinic/assets/img/favicon.svg"
+    },
+    {
+      "path": "source/assets/img/grace-liu.svg",
+      "sha256": "098b27579917bc87395bc988c21f8a40a18ab1fb6aa8e5414ef7eb8dc2c6035a",
+      "source_path": "clinic/assets/img/grace-liu.svg"
+    },
+    {
+      "path": "source/assets/img/hero.svg",
+      "sha256": "23c1ac64e222af91b374eb5c823b7fd018b255cebb03eab885151564b9a60b32",
+      "source_path": "clinic/assets/img/hero.svg"
+    },
+    {
+      "path": "source/assets/img/jordan-ellis.svg",
+      "sha256": "0aa2587bdd3d566ea559af4f691842c63b697320f120644c23c9339bfd691eaa",
+      "source_path": "clinic/assets/img/jordan-ellis.svg"
+    },
+    {
+      "path": "source/assets/img/map.svg",
+      "sha256": "6055b150549d4460ad648a739c98d95dbb11972e392c9879cbf5ae04d77073a2",
+      "source_path": "clinic/assets/img/map.svg"
+    },
+    {
+      "path": "source/assets/img/og-image.png",
+      "sha256": "1d1706fdef5b95903b39f2114f9ee602648f8faa8c8fbdb81c5f5f2cd5ec2ecc",
+      "source_path": "clinic/assets/img/og-image.png"
+    },
+    {
+      "path": "source/assets/img/og-image.svg",
+      "sha256": "b36305fc0010857068b1b78eb2d1f0fa50e12703b691d081d973dc1462f87601",
+      "source_path": "clinic/assets/img/og-image.svg"
+    },
+    {
+      "path": "source/assets/img/sofia-marchetti.svg",
+      "sha256": "47c7fd6e2e0ccc88fd44da17c2f30e07e5dbe1991daee1a1f77335934721bf6e",
+      "source_path": "clinic/assets/img/sofia-marchetti.svg"
+    },
+    {
+      "path": "source/assets/js/main.js",
+      "sha256": "2b6667f2c3135c90fa304da11ed6dfd8ad191d55b03df308356c58c6d150734d",
+      "source_path": "clinic/assets/js/main.js"
+    },
+    {
+      "path": "source/contact.html",
+      "sha256": "3f34ee003830d6c5a6b9816951071a9b5454d546cc79191190777d7500df65a0",
+      "source_path": "clinic/contact.html"
+    },
+    {
+      "path": "source/index.html",
+      "sha256": "dc57206209b86a086a1486b9dd0f2e505beca31e8ce68c68e8ad31af52557798",
+      "source_path": "clinic/index.html"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "e9b844fde816736672ed01dabd84e7da6cb0af3b074ee04df62f42ac80a5f5a8",
+      "source_path": "clinic/package.json"
+    },
+    {
+      "path": "source/patients.html",
+      "sha256": "ab4a05cd4a3abe4884ae6b64e61b5208efe78f92250b8b762c59f728863a2784",
+      "source_path": "clinic/patients.html"
+    },
+    {
+      "path": "source/service.html",
+      "sha256": "df8b809ddf4befe373fc6b9124f5d21b4133b929880995cf3a38ae5f0daeea73",
+      "source_path": "clinic/service.html"
+    },
+    {
+      "path": "source/services.html",
+      "sha256": "e7bee6c5216543a6143a23fdbdbf44fa1a5ecba68047cdb7a3e21d5351c6bbd7",
+      "source_path": "clinic/services.html"
+    },
+    {
+      "path": "source/src/input.css",
+      "sha256": "c0d6fde03f9ffd07a85339c3e1eabbb163a51e57d2b12928cabcfeeff0c9d027",
+      "source_path": "clinic/src/input.css"
+    },
+    {
+      "path": "source/team.html",
+      "sha256": "7e0938004e47de1f2e48e47c551d66f0619db9e890526f4e9b1f21dcd31ec436",
+      "source_path": "clinic/team.html"
+    }
+  ],
+  "client_ready": false
+}

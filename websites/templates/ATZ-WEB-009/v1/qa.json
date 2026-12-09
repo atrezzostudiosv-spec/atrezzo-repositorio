@@ -1,0 +1,297 @@
+{
+  "status": "passed",
+  "routes": 9,
+  "checks": [
+    {
+      "route": "404.html",
+      "width": 375,
+      "ok": true,
+      "heading": "This page has gone missing, like a baby tooth.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "book.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Book a visit in about two minutes.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Say hello. We’re a friendly bunch.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "emergency.html",
+      "width": 375,
+      "ok": true,
+      "heading": "In pain? We’ll see you today.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Dentistry that’s worth smiling about.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "new-patients.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Nice to meet you. Here’s what happens next.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "pricing.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Honest prices, before you sit down.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 375,
+      "ok": true,
+      "heading": "The people behind the smiles.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "treatments.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Gentle care for every smile in the family.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 768,
+      "ok": true,
+      "heading": "This page has gone missing, like a baby tooth.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "book.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Book a visit in about two minutes.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Say hello. We’re a friendly bunch.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "emergency.html",
+      "width": 768,
+      "ok": true,
+      "heading": "In pain? We’ll see you today.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Dentistry that’s worth smiling about.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "new-patients.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Nice to meet you. Here’s what happens next.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "pricing.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Honest prices, before you sit down.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 768,
+      "ok": true,
+      "heading": "The people behind the smiles.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "treatments.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Gentle care for every smile in the family.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "This page has gone missing, like a baby tooth.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "book.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Book a visit in about two minutes.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Say hello. We’re a friendly bunch.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "emergency.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "In pain? We’ll see you today.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Dentistry that’s worth smiling about.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "new-patients.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Nice to meet you. Here’s what happens next.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "pricing.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Honest prices, before you sit down.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "The people behind the smiles.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "treatments.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Gentle care for every smile in the family.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "404.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "This page has gone missing, like a baby tooth.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "book.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Book a visit in about two minutes.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "contact.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Say hello. We’re a friendly bunch.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "emergency.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "In pain? We’ll see you today.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Dentistry that’s worth smiling about.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "new-patients.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Nice to meet you. Here’s what happens next.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "pricing.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Honest prices, before you sit down.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "team.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "The people behind the smiles.",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "treatments.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Gentle care for every smile in the family.",
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "failures": [],
+  "external_media": "Remote fonts and photos deliberately blocked in route QA; visual parity of remote media not asserted",
+  "client_ready": false
+}

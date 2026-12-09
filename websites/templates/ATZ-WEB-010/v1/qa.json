@@ -1,0 +1,937 @@
+{
+  "status": "passed",
+  "routes": 29,
+  "checks": [
+    {
+      "route": "index.html",
+      "width": 375,
+      "ok": true,
+      "heading": "Compassionate Carefor a Healthier You",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/about",
+      "width": 375,
+      "ok": true,
+      "heading": "About CareWell Clinic",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services",
+      "width": 375,
+      "ok": true,
+      "heading": "Our Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/doctors",
+      "width": 375,
+      "ok": true,
+      "heading": "Meet Our Expert Doctors",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/reports",
+      "width": 375,
+      "ok": true,
+      "heading": "Lab Reports",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/packages",
+      "width": 375,
+      "ok": true,
+      "heading": "Health Check-up Packages",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/faq",
+      "width": 375,
+      "ok": true,
+      "heading": "Frequently Asked Questions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/gallery",
+      "width": 375,
+      "ok": true,
+      "heading": "Gallery",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/careers",
+      "width": 375,
+      "ok": true,
+      "heading": "Careers at CareWell",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog",
+      "width": 375,
+      "ok": true,
+      "heading": "Health Blog",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/contact",
+      "width": 375,
+      "ok": true,
+      "heading": "Contact Us",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/appointment",
+      "width": 375,
+      "ok": true,
+      "heading": "Book an Appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/privacy-policy",
+      "width": 375,
+      "ok": true,
+      "heading": "Privacy Policy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/terms",
+      "width": 375,
+      "ok": true,
+      "heading": "Terms & Conditions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/general-consultation",
+      "width": 375,
+      "ok": true,
+      "heading": "General Consultation",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/pediatrics",
+      "width": 375,
+      "ok": true,
+      "heading": "Pediatrics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/gynecology",
+      "width": 375,
+      "ok": true,
+      "heading": "Gynecology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dermatology",
+      "width": 375,
+      "ok": true,
+      "heading": "Dermatology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/cardiology",
+      "width": 375,
+      "ok": true,
+      "heading": "Cardiology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/orthopedics",
+      "width": 375,
+      "ok": true,
+      "heading": "Orthopedics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dental-care",
+      "width": 375,
+      "ok": true,
+      "heading": "Dental Care",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/lab-services",
+      "width": 375,
+      "ok": true,
+      "heading": "Lab Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/10-habits-for-a-healthier-heart",
+      "width": 375,
+      "ok": true,
+      "heading": "10 Simple Habits for a Healthier Heart",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/child-vaccination-schedule-guide",
+      "width": 375,
+      "ok": true,
+      "heading": "A Parent's Guide to Child Vaccination Schedules",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/monsoon-skin-care-tips",
+      "width": 375,
+      "ok": true,
+      "heading": "Monsoon Skin Care: Tips from a Dermatologist",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/why-annual-health-checkups-matter",
+      "width": 375,
+      "ok": true,
+      "heading": "Why Annual Health Check-ups Matter",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/protecting-your-joints-as-you-age",
+      "width": 375,
+      "ok": true,
+      "heading": "Protecting Your Joints as You Age",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/nutrition-during-pregnancy",
+      "width": 375,
+      "ok": true,
+      "heading": "Nutrition Essentials During Pregnancy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/not-found",
+      "width": 375,
+      "ok": true,
+      "heading": "Page not found",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 768,
+      "ok": true,
+      "heading": "Compassionate Carefor a Healthier You",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/about",
+      "width": 768,
+      "ok": true,
+      "heading": "About CareWell Clinic",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services",
+      "width": 768,
+      "ok": true,
+      "heading": "Our Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/doctors",
+      "width": 768,
+      "ok": true,
+      "heading": "Meet Our Expert Doctors",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/reports",
+      "width": 768,
+      "ok": true,
+      "heading": "Lab Reports",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/packages",
+      "width": 768,
+      "ok": true,
+      "heading": "Health Check-up Packages",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/faq",
+      "width": 768,
+      "ok": true,
+      "heading": "Frequently Asked Questions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/gallery",
+      "width": 768,
+      "ok": true,
+      "heading": "Gallery",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/careers",
+      "width": 768,
+      "ok": true,
+      "heading": "Careers at CareWell",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog",
+      "width": 768,
+      "ok": true,
+      "heading": "Health Blog",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/contact",
+      "width": 768,
+      "ok": true,
+      "heading": "Contact Us",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/appointment",
+      "width": 768,
+      "ok": true,
+      "heading": "Book an Appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/privacy-policy",
+      "width": 768,
+      "ok": true,
+      "heading": "Privacy Policy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/terms",
+      "width": 768,
+      "ok": true,
+      "heading": "Terms & Conditions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/general-consultation",
+      "width": 768,
+      "ok": true,
+      "heading": "General Consultation",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/pediatrics",
+      "width": 768,
+      "ok": true,
+      "heading": "Pediatrics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/gynecology",
+      "width": 768,
+      "ok": true,
+      "heading": "Gynecology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dermatology",
+      "width": 768,
+      "ok": true,
+      "heading": "Dermatology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/cardiology",
+      "width": 768,
+      "ok": true,
+      "heading": "Cardiology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/orthopedics",
+      "width": 768,
+      "ok": true,
+      "heading": "Orthopedics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dental-care",
+      "width": 768,
+      "ok": true,
+      "heading": "Dental Care",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/lab-services",
+      "width": 768,
+      "ok": true,
+      "heading": "Lab Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/10-habits-for-a-healthier-heart",
+      "width": 768,
+      "ok": true,
+      "heading": "10 Simple Habits for a Healthier Heart",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/child-vaccination-schedule-guide",
+      "width": 768,
+      "ok": true,
+      "heading": "A Parent's Guide to Child Vaccination Schedules",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/monsoon-skin-care-tips",
+      "width": 768,
+      "ok": true,
+      "heading": "Monsoon Skin Care: Tips from a Dermatologist",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/why-annual-health-checkups-matter",
+      "width": 768,
+      "ok": true,
+      "heading": "Why Annual Health Check-ups Matter",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/protecting-your-joints-as-you-age",
+      "width": 768,
+      "ok": true,
+      "heading": "Protecting Your Joints as You Age",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/nutrition-during-pregnancy",
+      "width": 768,
+      "ok": true,
+      "heading": "Nutrition Essentials During Pregnancy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/not-found",
+      "width": 768,
+      "ok": true,
+      "heading": "Page not found",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1024,
+      "ok": true,
+      "heading": "Compassionate Carefor a Healthier You",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/about",
+      "width": 1024,
+      "ok": true,
+      "heading": "About CareWell Clinic",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services",
+      "width": 1024,
+      "ok": true,
+      "heading": "Our Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/doctors",
+      "width": 1024,
+      "ok": true,
+      "heading": "Meet Our Expert Doctors",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/reports",
+      "width": 1024,
+      "ok": true,
+      "heading": "Lab Reports",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/packages",
+      "width": 1024,
+      "ok": true,
+      "heading": "Health Check-up Packages",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/faq",
+      "width": 1024,
+      "ok": true,
+      "heading": "Frequently Asked Questions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/gallery",
+      "width": 1024,
+      "ok": true,
+      "heading": "Gallery",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/careers",
+      "width": 1024,
+      "ok": true,
+      "heading": "Careers at CareWell",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog",
+      "width": 1024,
+      "ok": true,
+      "heading": "Health Blog",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/contact",
+      "width": 1024,
+      "ok": true,
+      "heading": "Contact Us",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/appointment",
+      "width": 1024,
+      "ok": true,
+      "heading": "Book an Appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/privacy-policy",
+      "width": 1024,
+      "ok": true,
+      "heading": "Privacy Policy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/terms",
+      "width": 1024,
+      "ok": true,
+      "heading": "Terms & Conditions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/general-consultation",
+      "width": 1024,
+      "ok": true,
+      "heading": "General Consultation",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/pediatrics",
+      "width": 1024,
+      "ok": true,
+      "heading": "Pediatrics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/gynecology",
+      "width": 1024,
+      "ok": true,
+      "heading": "Gynecology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dermatology",
+      "width": 1024,
+      "ok": true,
+      "heading": "Dermatology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/cardiology",
+      "width": 1024,
+      "ok": true,
+      "heading": "Cardiology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/orthopedics",
+      "width": 1024,
+      "ok": true,
+      "heading": "Orthopedics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dental-care",
+      "width": 1024,
+      "ok": true,
+      "heading": "Dental Care",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/lab-services",
+      "width": 1024,
+      "ok": true,
+      "heading": "Lab Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/10-habits-for-a-healthier-heart",
+      "width": 1024,
+      "ok": true,
+      "heading": "10 Simple Habits for a Healthier Heart",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/child-vaccination-schedule-guide",
+      "width": 1024,
+      "ok": true,
+      "heading": "A Parent's Guide to Child Vaccination Schedules",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/monsoon-skin-care-tips",
+      "width": 1024,
+      "ok": true,
+      "heading": "Monsoon Skin Care: Tips from a Dermatologist",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/why-annual-health-checkups-matter",
+      "width": 1024,
+      "ok": true,
+      "heading": "Why Annual Health Check-ups Matter",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/protecting-your-joints-as-you-age",
+      "width": 1024,
+      "ok": true,
+      "heading": "Protecting Your Joints as You Age",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/nutrition-during-pregnancy",
+      "width": 1024,
+      "ok": true,
+      "heading": "Nutrition Essentials During Pregnancy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/not-found",
+      "width": 1024,
+      "ok": true,
+      "heading": "Page not found",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html",
+      "width": 1440,
+      "ok": true,
+      "heading": "Compassionate Carefor a Healthier You",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/about",
+      "width": 1440,
+      "ok": true,
+      "heading": "About CareWell Clinic",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services",
+      "width": 1440,
+      "ok": true,
+      "heading": "Our Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/doctors",
+      "width": 1440,
+      "ok": true,
+      "heading": "Meet Our Expert Doctors",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/reports",
+      "width": 1440,
+      "ok": true,
+      "heading": "Lab Reports",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/packages",
+      "width": 1440,
+      "ok": true,
+      "heading": "Health Check-up Packages",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/faq",
+      "width": 1440,
+      "ok": true,
+      "heading": "Frequently Asked Questions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/gallery",
+      "width": 1440,
+      "ok": true,
+      "heading": "Gallery",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/careers",
+      "width": 1440,
+      "ok": true,
+      "heading": "Careers at CareWell",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog",
+      "width": 1440,
+      "ok": true,
+      "heading": "Health Blog",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/contact",
+      "width": 1440,
+      "ok": true,
+      "heading": "Contact Us",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/appointment",
+      "width": 1440,
+      "ok": true,
+      "heading": "Book an Appointment",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/privacy-policy",
+      "width": 1440,
+      "ok": true,
+      "heading": "Privacy Policy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/terms",
+      "width": 1440,
+      "ok": true,
+      "heading": "Terms & Conditions",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/general-consultation",
+      "width": 1440,
+      "ok": true,
+      "heading": "General Consultation",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/pediatrics",
+      "width": 1440,
+      "ok": true,
+      "heading": "Pediatrics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/gynecology",
+      "width": 1440,
+      "ok": true,
+      "heading": "Gynecology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dermatology",
+      "width": 1440,
+      "ok": true,
+      "heading": "Dermatology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/cardiology",
+      "width": 1440,
+      "ok": true,
+      "heading": "Cardiology",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/orthopedics",
+      "width": 1440,
+      "ok": true,
+      "heading": "Orthopedics",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/dental-care",
+      "width": 1440,
+      "ok": true,
+      "heading": "Dental Care",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/services/lab-services",
+      "width": 1440,
+      "ok": true,
+      "heading": "Lab Services",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/10-habits-for-a-healthier-heart",
+      "width": 1440,
+      "ok": true,
+      "heading": "10 Simple Habits for a Healthier Heart",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/child-vaccination-schedule-guide",
+      "width": 1440,
+      "ok": true,
+      "heading": "A Parent's Guide to Child Vaccination Schedules",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/monsoon-skin-care-tips",
+      "width": 1440,
+      "ok": true,
+      "heading": "Monsoon Skin Care: Tips from a Dermatologist",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/why-annual-health-checkups-matter",
+      "width": 1440,
+      "ok": true,
+      "heading": "Why Annual Health Check-ups Matter",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/protecting-your-joints-as-you-age",
+      "width": 1440,
+      "ok": true,
+      "heading": "Protecting Your Joints as You Age",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/blog/nutrition-during-pregnancy",
+      "width": 1440,
+      "ok": true,
+      "heading": "Nutrition Essentials During Pregnancy",
+      "overflow": false,
+      "errors": []
+    },
+    {
+      "route": "index.html#/not-found",
+      "width": 1440,
+      "ok": true,
+      "heading": "Page not found",
+      "overflow": false,
+      "errors": []
+    }
+  ],
+  "failures": [],
+  "external_media": "Remote fonts and photos deliberately blocked in route QA; visual parity of remote media not asserted",
+  "client_ready": false
+}

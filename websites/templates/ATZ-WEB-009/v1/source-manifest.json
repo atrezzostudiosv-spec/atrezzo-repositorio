@@ -1,0 +1,166 @@
+{
+  "repository": "empeeryal/freeframe-templates",
+  "commit": "2986371e14d6dbb40d0bbb634568e9be723b2828",
+  "license": "MIT",
+  "license_source": "upstream LICENSE.txt",
+  "source_files": 31,
+  "package_sha256": "0164e04e81a70759918fb34bbc17f5072681048c558e77269018f0eb7d6e13f7",
+  "source_file_hashes": [
+    {
+      "path": "source/404.html",
+      "sha256": "98eb3a603f5a073f5d94a2d052ac61c43d96620213bf2f022985d28c9c05111b",
+      "source_path": "smile/404.html"
+    },
+    {
+      "path": "source/CHANGELOG.md",
+      "sha256": "2de33293b759bf0c2a7595e48bcf3eb25c168c315533d2d14ee840ca5bb647d6",
+      "source_path": "smile/CHANGELOG.md"
+    },
+    {
+      "path": "source/DOCS.md",
+      "sha256": "0effb16fae463d27192372c6b82512b53bc6f320499bfa07f0311502527895fa",
+      "source_path": "smile/DOCS.md"
+    },
+    {
+      "path": "source/LICENSE.txt",
+      "sha256": "3f79343ee10fa8a579747caed8d33a3d17a63c5fcb087627665cc294ad1b0fb3",
+      "source_path": "smile/LICENSE.txt"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "74403ed2ca5877274d5e1cc87dfff6b34188625adedfed3a81b9b257f925fc5f",
+      "source_path": "smile/README.md"
+    },
+    {
+      "path": "source/assets/css/style.css",
+      "sha256": "8a78a908bfd9f42ec83d88193d32942f43df3f646cebb8bf81ac7b52c820f144",
+      "source_path": "smile/assets/css/style.css"
+    },
+    {
+      "path": "source/assets/img/amir-haddad.svg",
+      "sha256": "dec2cb147f9d9cfbb4436ad78cec8da6aecf795f3b894f309e190ebd9503dc18",
+      "source_path": "smile/assets/img/amir-haddad.svg"
+    },
+    {
+      "path": "source/assets/img/dr-lindqvist.svg",
+      "sha256": "0557778f9073c771e1c97529e4b97202befbb8f38017e10690c8993ce5c9e3e4",
+      "source_path": "smile/assets/img/dr-lindqvist.svg"
+    },
+    {
+      "path": "source/assets/img/dr-natarajan.svg",
+      "sha256": "df3383d4512ca63b5b3eb3108ddb9a4952fc9e59260f3ba80a693fb980d1df0f",
+      "source_path": "smile/assets/img/dr-natarajan.svg"
+    },
+    {
+      "path": "source/assets/img/dr-okafor.svg",
+      "sha256": "a8a6d40660ad55de7b3a08167a21d56841154255a9b5504ee2e03dae5cf55979",
+      "source_path": "smile/assets/img/dr-okafor.svg"
+    },
+    {
+      "path": "source/assets/img/dr-reyes.svg",
+      "sha256": "08bba22acf808bbafb4d54461a238768ab497b2126135a6efe98375d41f90706",
+      "source_path": "smile/assets/img/dr-reyes.svg"
+    },
+    {
+      "path": "source/assets/img/favicon.svg",
+      "sha256": "20908279ef378440e4390361ce54f349cdb2a7ae4be28a28f030f9abe83fdbf5",
+      "source_path": "smile/assets/img/favicon.svg"
+    },
+    {
+      "path": "source/assets/img/hero.svg",
+      "sha256": "660728289030104f6f0e1d311a8832cf32421507948c0cae4ce1ac536b3c5310",
+      "source_path": "smile/assets/img/hero.svg"
+    },
+    {
+      "path": "source/assets/img/jess-kowalski.svg",
+      "sha256": "fb098467ce6f541d529f7abb24ed3a67da88ae248f623434235bb6cd1142720f",
+      "source_path": "smile/assets/img/jess-kowalski.svg"
+    },
+    {
+      "path": "source/assets/img/kit-moreau.svg",
+      "sha256": "6321177a37156856e7311eab8202d4a27c1a9daed5072ac0d34c21fd7766bd1b",
+      "source_path": "smile/assets/img/kit-moreau.svg"
+    },
+    {
+      "path": "source/assets/img/lena-brooks.svg",
+      "sha256": "cc22ba0f45db5054e9ea0d072b131e341dd61af81c7a8bc02a03e7ae5349d881",
+      "source_path": "smile/assets/img/lena-brooks.svg"
+    },
+    {
+      "path": "source/assets/img/map.svg",
+      "sha256": "244796d7de63a28161e176820da462e122628b7b74eaf9826712763e5f66c086",
+      "source_path": "smile/assets/img/map.svg"
+    },
+    {
+      "path": "source/assets/img/og-image.png",
+      "sha256": "7c3b4cdf70a3c32d02d5697e4d3fbf48122035d01eee9cdfb78792dcab30d859",
+      "source_path": "smile/assets/img/og-image.png"
+    },
+    {
+      "path": "source/assets/img/og-image.svg",
+      "sha256": "a0250023ac056b99ecf3d620aad7560f85371c43a652fd25d1a3ec07cc6afb9a",
+      "source_path": "smile/assets/img/og-image.svg"
+    },
+    {
+      "path": "source/assets/img/rosa-delgado.svg",
+      "sha256": "2130502b0fcc3c554018c15da114fb50e77ac25de96813fe4790f1abf982f68f",
+      "source_path": "smile/assets/img/rosa-delgado.svg"
+    },
+    {
+      "path": "source/assets/js/main.js",
+      "sha256": "26ad39712656eb051b6baf1d88483179b4a2ddc88ad90e7654398cd7edda108d",
+      "source_path": "smile/assets/js/main.js"
+    },
+    {
+      "path": "source/book.html",
+      "sha256": "f9666746baa1eff1d1b077d0959117b0875a1ed387d33ee9e71db37dcd982c2c",
+      "source_path": "smile/book.html"
+    },
+    {
+      "path": "source/contact.html",
+      "sha256": "3c6bf06853e40fd3a3de54a8f5643a5fa4168cf46efbedaa54576cdd45287042",
+      "source_path": "smile/contact.html"
+    },
+    {
+      "path": "source/emergency.html",
+      "sha256": "0777cecc0b86a4349cc381ef22aa93d4a91e7a7e6eb9937f64c21c5205c192df",
+      "source_path": "smile/emergency.html"
+    },
+    {
+      "path": "source/index.html",
+      "sha256": "c56835b69e87ec70abecb4e388c57f859ddcf89d3f596756a1c20fcb4e1b5722",
+      "source_path": "smile/index.html"
+    },
+    {
+      "path": "source/new-patients.html",
+      "sha256": "41e48bcb8f7db9f4bfee151a95369484a35ce2f11e14f1d23f920a6a9ae1f037",
+      "source_path": "smile/new-patients.html"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "38d4bfccd1917a6adaec4f70ff317ee29b3c3363bcc05474e034ab690d5d16eb",
+      "source_path": "smile/package.json"
+    },
+    {
+      "path": "source/pricing.html",
+      "sha256": "7a795ddec511af3c47ca0fb4bbe2c39303376bf7dcf413821c509e5e4273fc0d",
+      "source_path": "smile/pricing.html"
+    },
+    {
+      "path": "source/src/input.css",
+      "sha256": "cf9d86ae9c74bca6f7b34a5226c8dfd8eb9f791d0ff0b8a5b1a6ab19abe5f5ee",
+      "source_path": "smile/src/input.css"
+    },
+    {
+      "path": "source/team.html",
+      "sha256": "edc49c6343f6ad52d0d899b11293184a2917ae85bc88a37719ee074b00a4184c",
+      "source_path": "smile/team.html"
+    },
+    {
+      "path": "source/treatments.html",
+      "sha256": "197174dc35d19ded04bebc59f6298a4d985250d3660f4b13cca8c5e6b1f7480f",
+      "source_path": "smile/treatments.html"
+    }
+  ],
+  "client_ready": false
+}

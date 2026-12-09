@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(a&&/^(tel:|mailto:|https?:)/i.test(a.getAttribute('href'))){e.preventDefault()}},true);document.addEventListener('submit',function(e){e.preventDefault()},true);
