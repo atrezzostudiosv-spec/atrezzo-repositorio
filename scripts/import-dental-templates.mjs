@@ -11,7 +11,7 @@ const json=(p,x)=>put(p,JSON.stringify(x,null,2)+'\n');
 const pin='2986371e14d6dbb40d0bbb634568e9be723b2828',cpin='9de36da036699f910cee51e8af37667535c081cd';
 const cwd=process.cwd(),catalog=JSON.parse(str('registry/websites.json'));
 const entries=[
- {id:'ATZ-WEB-008',title:'Brightside Dental — Clinic',name:'Clinic / Brightside Dental',folder:'clinic',repo:'empeeryal/freeframe-templates',pin,version:'1.1.7',source:'/tmp/freeframe-dental/clinic',url:'https://freeframe.dev/templates/clinic',docs:'https://freeframe.dev/templates/clinic/docs',desc:'Website dental multipágina, agenda guiada, equipo, tratamientos, información de pacientes y contacto. Práctica ficticia de Freeframe; ilustraciones originales MIT.'},
+ {id:'ATZ-WEB-008',title:'Brightside Dental — Clinic',name:'Clinic / Brightside Dental',folder:'clinic',repo:'empeeryal/freeframe-templates',pin,version:'1.1.14',source:'/tmp/freeframe-dental/clinic',url:'https://freeframe.dev/templates/clinic',docs:'https://freeframe.dev/templates/clinic/docs',desc:'Website dental multipágina, agenda guiada, equipo, tratamientos, información de pacientes y contacto. Práctica ficticia de Freeframe; ilustraciones originales MIT.'},
  {id:'ATZ-WEB-009',title:'Grin Lane Dental — Smile',name:'Smile / Grin Lane Dental',folder:'smile',repo:'empeeryal/freeframe-templates',pin,version:'1.0.11',source:'/tmp/freeframe-dental/smile',url:'https://freeframe.dev/templates/smile',docs:'https://freeframe.dev/templates/smile/docs',desc:'Website dental familiar y cosmético, reserva guiada, estimador de costes, equipo, pacientes y guía de urgencias de demostración. Ilustraciones originales MIT.'},
  {id:'ATZ-WEB-010',title:'CareWell Clinic',name:'CareWell Clinic / CodesPanda',repo:'codespanda/carewell-clinic',pin:cpin,version:'1.0.0',source:'/tmp/carewell-source',url:'https://carewellclinic.codespanda.com/',docs:'https://codespanda.com/templates/carewell-clinic/docs',desc:'Website de clínica multidisciplinaria en React/Vite: especialidades, médicos, citas, paquetes, galería, blog y consulta de informes de ejemplo. Medios externos no archivados; licencia MIT declarada por el proveedor.'}
 ];
@@ -83,6 +83,8 @@ try{
      const page=await context.newPage();let errors=[];page.on('pageerror',err=>errors.push(String(err)));
      for(const route of entry.pages){
        errors=[];const url='http://127.0.0.1:8765/'+root+'/site/'+route;
+       // HashRouter route changes do not return a new HTTP response. Load each route independently.
+       await page.goto('about:blank');
        const res=await page.goto(url,{waitUntil:'domcontentloaded'});await page.locator('h1').first().waitFor({state:'attached',timeout:12000});
        await page.waitForTimeout(100);
        const result=await page.evaluate(()=>({h1:document.querySelector('h1')?.textContent?.trim(),visible:document.body.innerText.trim().length,overflow:document.documentElement.scrollWidth>innerWidth+2,robots:document.querySelector('meta[name=robots]')?.content,csp:document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.content}));

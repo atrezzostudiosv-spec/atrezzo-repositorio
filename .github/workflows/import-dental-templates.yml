@@ -11,6 +11,8 @@ jobs:
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -31,12 +33,15 @@ jobs:
           node scripts/import-dental-templates.mjs
       - run: npm test
       - name: Commit only validated template outputs
+        env:
+          GH_WRITE_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add registry/websites.json websites/templates/ATZ-WEB-008/v1 websites/templates/ATZ-WEB-009/v1 websites/templates/ATZ-WEB-010/v1
           git commit -m "Import and verify three licensed dental and clinic templates"
-          git push origin HEAD:lab/dental-template-import
+          auth=$(printf 'x-access-token:%s' "$GH_WRITE_TOKEN" | base64 -w0)
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push origin HEAD:lab/dental-template-import
       - uses: actions/upload-artifact@v4
         if: always()
         with:
