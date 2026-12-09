@@ -1,0 +1,306 @@
+{
+  "repository": "codespanda/carewell-clinic",
+  "commit": "9de36da036699f910cee51e8af37667535c081cd",
+  "license": "MIT",
+  "license_source": "https://codespanda.com/templates/carewell-clinic/docs",
+  "source_files": 59,
+  "package_sha256": "e83e4b626e943fa7a14677f88f9471ecf7c750f2cc92b185d5bae1c05bf5cdd1",
+  "source_file_hashes": [
+    {
+      "path": "upstream-deployment/.github/workflows/deploy.yml",
+      "sha256": "c852781097ec4380edee32233d48ff88f841ea25c6b8b484a71e21fa108e923b",
+      "source_path": ".github/workflows/deploy.yml"
+    },
+    {
+      "path": "source/.gitignore",
+      "sha256": "e7e54775c4ab3db973dae289c9007c4c9cb7ef46aaf8a94365545c59987f4136",
+      "source_path": ".gitignore"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "4db4bea38662ff8278b5689e4ef0f0969cb95a475a803a73ff24f2be032bee99",
+      "source_path": "README.md"
+    },
+    {
+      "path": "source/components.json",
+      "sha256": "9e81160a2b26a387ff8bfdade34ec7a066e58b4b5305e3cd24dd8e9ccd99af18",
+      "source_path": "components.json"
+    },
+    {
+      "path": "source/docs/appointment.webp",
+      "sha256": "262a07451e76c7849a76c5a7908de07e6dedbbefa34eb402f1410cba4c0f2c03",
+      "source_path": "docs/appointment.webp"
+    },
+    {
+      "path": "source/docs/doctors.webp",
+      "sha256": "158e5b7c9502078209e4bc1516f3089ac2fa67ac5d5a1f14945a1d80415099b8",
+      "source_path": "docs/doctors.webp"
+    },
+    {
+      "path": "source/docs/packages.webp",
+      "sha256": "a9d712163f601693039de62a7e24fe45383affa01c5a5360730afb3b94d62f3d",
+      "source_path": "docs/packages.webp"
+    },
+    {
+      "path": "source/docs/preview.webp",
+      "sha256": "89a7831661d82d264d77f4fdcce65c2f156772655e66b99078b154abbe237cc9",
+      "source_path": "docs/preview.webp"
+    },
+    {
+      "path": "source/index.html",
+      "sha256": "5f7cc7a399e85e59bfca7c25937431b78c004439113c3e370a680a8172fc8e63",
+      "source_path": "index.html"
+    },
+    {
+      "path": "source/jsconfig.json",
+      "sha256": "28761de10c298a45d2269aeca8b7300159d3c34e42c797ccda690ba7c673734b",
+      "source_path": "jsconfig.json"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "db8d281c51598c3d1ecaa3d417084d5f68746af70400fb888f94896017c29b2e",
+      "source_path": "package-lock.json"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "fb05be7a6299c2d5bf0e2ea6829dc0a14ec9cdc2d6f4bbb22478a86d1483ef2a",
+      "source_path": "package.json"
+    },
+    {
+      "path": "upstream-deployment/public/CNAME",
+      "sha256": "1a26a0fdfcce7a5d5d5acc3be976c0986673df10da0709a2f93eaf3f17695f3f",
+      "source_path": "public/CNAME"
+    },
+    {
+      "path": "source/public/favicon.svg",
+      "sha256": "32eb0fe4e5c94f4c66e1048ed95054a4e7e72529a5bb169d2932eb75dd0055d7",
+      "source_path": "public/favicon.svg"
+    },
+    {
+      "path": "source/src/App.jsx",
+      "sha256": "cabdc997520ce707e2261174c2cdaea5bce76d5410992f93e90a78f36970e5c2",
+      "source_path": "src/App.jsx"
+    },
+    {
+      "path": "source/src/assets/hero-doctor-sm.webp",
+      "sha256": "e6d58d7db2f3d4cada264311d35dbc87062b158a03db49a0735bd8919b6a1ee6",
+      "source_path": "src/assets/hero-doctor-sm.webp"
+    },
+    {
+      "path": "source/src/assets/hero-doctor.webp",
+      "sha256": "5297cac289d8bb4fcf1fe2444b41683db2edf3483c1b8b80486bed90b0b91e13",
+      "source_path": "src/assets/hero-doctor.webp"
+    },
+    {
+      "path": "source/src/components/layout/Footer.jsx",
+      "sha256": "7484247bc3b62d2c1f05e9cd179ebc6683932fb4d8cf31836ec47df03e0cf07a",
+      "source_path": "src/components/layout/Footer.jsx"
+    },
+    {
+      "path": "source/src/components/layout/Layout.jsx",
+      "sha256": "10a13ce0df92eb1b540607a084c9291c0031e7a744eef5d004d87de6e4f6a05c",
+      "source_path": "src/components/layout/Layout.jsx"
+    },
+    {
+      "path": "source/src/components/layout/Navbar.jsx",
+      "sha256": "ecca04027fc7056a03fd6caf88974f910bf60421695325284931f7ee23d38d6c",
+      "source_path": "src/components/layout/Navbar.jsx"
+    },
+    {
+      "path": "source/src/components/sections/CtaBanner.jsx",
+      "sha256": "a285a9964a70df87bb80a13104d59a95655a29b7b47dceee13ef4e5b4f619cdc",
+      "source_path": "src/components/sections/CtaBanner.jsx"
+    },
+    {
+      "path": "source/src/components/sections/Doctors.jsx",
+      "sha256": "41bc9be4400203f2ba88d43b22d4a38df470292ad6ee00346ee455d0501fe33d",
+      "source_path": "src/components/sections/Doctors.jsx"
+    },
+    {
+      "path": "source/src/components/sections/Hero.jsx",
+      "sha256": "2be8f638c95bdb3fc7bbb8e5981da15dc83d5c834dc0534aa3907d4e38775660",
+      "source_path": "src/components/sections/Hero.jsx"
+    },
+    {
+      "path": "source/src/components/sections/InfoBar.jsx",
+      "sha256": "a304cfb809fde2693cc6cfad1f6e3ef78c3ef8ecc340a82f725f9d8857977285",
+      "source_path": "src/components/sections/InfoBar.jsx"
+    },
+    {
+      "path": "source/src/components/sections/ServicesGrid.jsx",
+      "sha256": "c46ad50382735f0ce42f6abb518e6920fbc709d4b7d730c3ff4ec08ae09196e9",
+      "source_path": "src/components/sections/ServicesGrid.jsx"
+    },
+    {
+      "path": "source/src/components/sections/StatsBar.jsx",
+      "sha256": "ec5b376142a82bfff64ce6355330099da687fc9e7a12333b32efcafc665aff50",
+      "source_path": "src/components/sections/StatsBar.jsx"
+    },
+    {
+      "path": "source/src/components/sections/Testimonials.jsx",
+      "sha256": "d872bc042b014b1b270b0d689cb10873bcc9c827a1b9f2a7d6122da8df3fe20e",
+      "source_path": "src/components/sections/Testimonials.jsx"
+    },
+    {
+      "path": "source/src/components/sections/WhyChoose.jsx",
+      "sha256": "bc7f9c810197c31ec087e09b920db8c7526c81238e8e29378897cd05d4af644a",
+      "source_path": "src/components/sections/WhyChoose.jsx"
+    },
+    {
+      "path": "source/src/components/shared.jsx",
+      "sha256": "a9b532432321b71f5919c6e47d92125e1cbb84bfbf755faca69ea44e0740e6cf",
+      "source_path": "src/components/shared.jsx"
+    },
+    {
+      "path": "source/src/components/ui/accordion.jsx",
+      "sha256": "7b459afbb4f5392c90b0bb08c83d9dfeee5995a3aba5d2ff1ac6383dc6372bb9",
+      "source_path": "src/components/ui/accordion.jsx"
+    },
+    {
+      "path": "source/src/components/ui/badge.jsx",
+      "sha256": "a9283006ae01b572a8a7202c66db04352d2060f66bd58fe765fc8b21e15a2f57",
+      "source_path": "src/components/ui/badge.jsx"
+    },
+    {
+      "path": "source/src/components/ui/button.jsx",
+      "sha256": "ca21a6824272f2b23bc27c35b3cac4d2a21322f5c5d004da592b5e7b3e06b2f0",
+      "source_path": "src/components/ui/button.jsx"
+    },
+    {
+      "path": "source/src/components/ui/card.jsx",
+      "sha256": "cc7d1bf7304ccc4f20cc8ac20c9e00bdcffee079d78b9b079e4740ab5bda8681",
+      "source_path": "src/components/ui/card.jsx"
+    },
+    {
+      "path": "source/src/components/ui/input.jsx",
+      "sha256": "2ad350860524ef2fa72e42e37e020fcafe56f8a0b6fd9725d316a283ee3e77b0",
+      "source_path": "src/components/ui/input.jsx"
+    },
+    {
+      "path": "source/src/components/ui/label.jsx",
+      "sha256": "50c72d14bae579b314a5818ab98279959fafa9a72fc94af103e0805a5fc987f1",
+      "source_path": "src/components/ui/label.jsx"
+    },
+    {
+      "path": "source/src/components/ui/separator.jsx",
+      "sha256": "8b8d6e5062d297e9565bda24ded51ede8a372b15eb3b0b8a21af3da36ec2fd96",
+      "source_path": "src/components/ui/separator.jsx"
+    },
+    {
+      "path": "source/src/components/ui/textarea.jsx",
+      "sha256": "3917534458e9358a6aff4b134c709b18fa194f2ecce81fd5592ed406e826db05",
+      "source_path": "src/components/ui/textarea.jsx"
+    },
+    {
+      "path": "source/src/data/extra.js",
+      "sha256": "c6b5472a2de3590568b0673db6b8860c5af66c98f3a2cb31713acb623acd8d71",
+      "source_path": "src/data/extra.js"
+    },
+    {
+      "path": "source/src/data/site.js",
+      "sha256": "81e3a22877c7bb3a24224f8fbe12567b41f8af1b244e6e6e199522dadb4af919",
+      "source_path": "src/data/site.js"
+    },
+    {
+      "path": "source/src/index.css",
+      "sha256": "4e4486bbe5ea0a17870308ca57b38c535edb1c4f4b0762c20fabc6ad25c90c74",
+      "source_path": "src/index.css"
+    },
+    {
+      "path": "source/src/lib/utils.js",
+      "sha256": "ba252326d87fbe9144ec41063847d1a50c161c65c8134b1c12c909d1cc2eae5a",
+      "source_path": "src/lib/utils.js"
+    },
+    {
+      "path": "source/src/main.jsx",
+      "sha256": "225ff1956f82f22718d418347d7b0e8e03a11df3cc137a587079295dffa1fc24",
+      "source_path": "src/main.jsx"
+    },
+    {
+      "path": "source/src/pages/About.jsx",
+      "sha256": "3a0b0e17b675d462a0003d1466ea216cd271e81fc7c58df1f4d9dd67b9663161",
+      "source_path": "src/pages/About.jsx"
+    },
+    {
+      "path": "source/src/pages/Appointment.jsx",
+      "sha256": "0c3e17501b2dbe49cb13ad9d7095a4f3bb2259db40be6a8399896b791d4d46a9",
+      "source_path": "src/pages/Appointment.jsx"
+    },
+    {
+      "path": "source/src/pages/Blog.jsx",
+      "sha256": "980d12cf3768e18a6b291420e953e50a4744d9e1d6ef02ba7fd12425f549b26d",
+      "source_path": "src/pages/Blog.jsx"
+    },
+    {
+      "path": "source/src/pages/BlogPost.jsx",
+      "sha256": "c24ded49952c6be33987109d38fa28531d720f8bb00cd28e4c3df87b484f4e7d",
+      "source_path": "src/pages/BlogPost.jsx"
+    },
+    {
+      "path": "source/src/pages/Careers.jsx",
+      "sha256": "39f759154cadab76ae7375fedece5916b79fe94e06d2d132ac55bef6480648c1",
+      "source_path": "src/pages/Careers.jsx"
+    },
+    {
+      "path": "source/src/pages/Contact.jsx",
+      "sha256": "c9d93b797c255f7204f255e010fed3f8db8b2878022957ec56dbe69a84bee2fe",
+      "source_path": "src/pages/Contact.jsx"
+    },
+    {
+      "path": "source/src/pages/DoctorsPage.jsx",
+      "sha256": "56051c89ba0d1c0a3670ead1bcf6031fb0760b2532499984df7ba316aa9e15c2",
+      "source_path": "src/pages/DoctorsPage.jsx"
+    },
+    {
+      "path": "source/src/pages/Faq.jsx",
+      "sha256": "ed467083331eece4628a29a4c88a8e4dd3d8cedc2351b074979a9245367b2021",
+      "source_path": "src/pages/Faq.jsx"
+    },
+    {
+      "path": "source/src/pages/Gallery.jsx",
+      "sha256": "91a95fed476f3d630eb0681cf060396e0c30ebbd9647edf9b0a28fa2750066ef",
+      "source_path": "src/pages/Gallery.jsx"
+    },
+    {
+      "path": "source/src/pages/Home.jsx",
+      "sha256": "f8dc5326349e4d3c58a32ba68ba6ecaad235601b4aa8cc9ea1ebada80402d62c",
+      "source_path": "src/pages/Home.jsx"
+    },
+    {
+      "path": "source/src/pages/Legal.jsx",
+      "sha256": "fb7a92ac21773b20a40b9c91ac8fe732af07e75800e0f1f5ce42b473009f373a",
+      "source_path": "src/pages/Legal.jsx"
+    },
+    {
+      "path": "source/src/pages/NotFound.jsx",
+      "sha256": "2b43d6e394de1ff5a51b42638659d35dd047005838b099bc87ea55e5b2dfc7fb",
+      "source_path": "src/pages/NotFound.jsx"
+    },
+    {
+      "path": "source/src/pages/Packages.jsx",
+      "sha256": "e12cca1e5549c2d441ac55a9445173037bcb356aafe03e42b421a4b3f949a96b",
+      "source_path": "src/pages/Packages.jsx"
+    },
+    {
+      "path": "source/src/pages/Reports.jsx",
+      "sha256": "b1fcb93fdcec0a8cd4b962469a617a4978dd93012a4d6807772be0feb30f8926",
+      "source_path": "src/pages/Reports.jsx"
+    },
+    {
+      "path": "source/src/pages/ServiceDetail.jsx",
+      "sha256": "fefeceba75296fd7cefa5d0afd73997f98c5fb71161b4253c4960d1f02da19d0",
+      "source_path": "src/pages/ServiceDetail.jsx"
+    },
+    {
+      "path": "source/src/pages/Services.jsx",
+      "sha256": "0ada022aa5ce02820ca85f2e870c5f8aefcd565a64467948d89de032246b158c",
+      "source_path": "src/pages/Services.jsx"
+    },
+    {
+      "path": "source/vite.config.js",
+      "sha256": "df7ca3343988114370830b5b3c0b37b030e8e0ac418548b713a3518fe89e3f35",
+      "source_path": "vite.config.js"
+    }
+  ],
+  "client_ready": false
+}
