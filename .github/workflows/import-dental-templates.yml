@@ -1,0 +1,52 @@
+name: Import licensed dental website templates
+on:
+  push:
+    branches: [lab/dental-template-import]
+    paths: ['scripts/import-dental-templates.mjs','.github/workflows/import-dental-templates.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright --ignore-scripts
+      - run: npx playwright install --only-shell chromium
+      - run: python3 -m pip install Pillow --break-system-packages
+      - name: Fetch immutable official source revisions
+        run: |
+          git clone --filter=blob:none --no-checkout https://github.com/empeeryal/freeframe-templates.git /tmp/freeframe-dental
+          git -C /tmp/freeframe-dental sparse-checkout init --cone
+          git -C /tmp/freeframe-dental sparse-checkout set clinic smile
+          git -C /tmp/freeframe-dental checkout 2986371e14d6dbb40d0bbb634568e9be723b2828
+          git clone --no-checkout https://github.com/codespanda/carewell-clinic.git /tmp/carewell-source
+          git -C /tmp/carewell-source checkout 9de36da036699f910cee51e8af37667535c081cd
+      - name: Package source and test full website previews
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/template-server.log 2>&1 &
+          node scripts/import-dental-templates.mjs
+      - run: npm test
+      - name: Commit only validated template outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry/websites.json websites/templates/ATZ-WEB-008/v1 websites/templates/ATZ-WEB-009/v1 websites/templates/ATZ-WEB-010/v1
+          git commit -m "Import and verify three licensed dental and clinic templates"
+          git push origin HEAD:lab/dental-template-import
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dental-template-import-evidence
+          path: |
+            websites/templates/ATZ-WEB-008/v1/qa.json
+            websites/templates/ATZ-WEB-009/v1/qa.json
+            websites/templates/ATZ-WEB-010/v1/qa.json
+            websites/templates/ATZ-WEB-008/v1/ATZ-WEB-008-v1.zip
+            websites/templates/ATZ-WEB-009/v1/ATZ-WEB-009-v1.zip
+            websites/templates/ATZ-WEB-010/v1/ATZ-WEB-010-v1.zip
+          retention-days: 7
+          if-no-files-found: warn
